@@ -1,0 +1,22 @@
+---
+title: "AI Powered Google Cert Pt 2"
+format: html
+editor: visual
+embed-resources: true
+---
+
+## Google Shopping Ads Cert Pt 2
+
+1.  Proof of completion
+
+![](Screenshot 2026-08-19 210854.jpg)
+
+2.  CPP Farm Store application reflection
+
+The final 3 Google Shopping Ads modules helped me understand how the CPP Farm Store could use digital ads to promote its in store products., reach new customers, and connect its physical store experience to an online one. One of the key topics i learned was that there is a difference between Google Ads and Google Merchant Center. Merchant Center stores and manages product info, while Google Ads is where promotional campaigns are created and managed. For the Farm Store, this means that their website must provide accurate product information and proper organization in order to launch an effective shopping campaign. A strong Merchant Center product feed would be important because shopping ads depend on product data rather than traditional key words. The Farm Store could include products that CPP grown to reach audiences in the local community who are very interested in natural produce. When including the products, their titles should be specific and descriptive so that they match what customers are searching for. Instead of just listing them as their simple product name, the Farm Store should focus on including more info on their product titles such as, weight, type of product, and maybe where it was grown. This would give customers much more useful information that helps them make a purchase decision. Having Accurate prices, availability, images, and descriptions would also help improve the customer UX.
+
+There is also an opportunity for the Farm Store to use Google's local shopping features, Because many local customers might prefer to visit the physical store, Merchant Center can help display locally available products across Google Search Shopping, Images, and even Maps. The Farm Store can take advantage of these tools especially with their seasonal produce, gift baskets, or other products that their customers tend to buy in store. The modules also showed how important it is to choose the right shopping campaign type. Performance Max for retail could be beneficial to the Farm Store in order to expand its reach across Search, Display, Discover, and Gmail. Google's AI can optimize bidding, budget allocation, audiences based on the CPP Farm Store's goals, in this case focusing on increasing sales of gift baskets. This was greatly help the Farm Store team if they do not have a marketing team with a lot of experience, as AI can guide them through the ads process and help them run a campaign.
+
+Through the last three modules, I learned that successful shopping advertising requires more than just creating an ad online. The Farm store would need to be able to provide accurate product data, clear business goals, effective creative assets, and a reliable performance measurement. Using these strategies could help grow awareness and attract more customers to their online store and physical store.
+
+Github link: <https://github.com/lahumada63/AI-Powered-Ads-Cert-Pt-2.git>
